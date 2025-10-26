@@ -1,0 +1,88 @@
+/* ✅ General body styling */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fffaf2;
+}
+
+/* ✅ Container */
+.main-container {
+  width: 80%;
+  margin: 20px auto;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: #fff;
+  padding: 20px;
+}
+
+/* ✅ Top Section */
+.detail {
+  text-align: center;
+  background-color: #ffe8cc;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.detail h1 {
+  color: #b35c00;
+  font-size: 2em;
+}
+
+.detail p {
+  font-size: 16px;
+  color: #333;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.detail a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background-color: #ff9900;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+/* ✅ Image Section */
+.imgs-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.imgs-container img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.imgs-container a {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #0077cc;
+  text-decoration: none;
+}
+
+/* ✅ Trivia Section */
+.trivia {
+  background-color: #fff3e6;
+  margin-top: 30px;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.trivia h2 {
+  text-align: center;
+  color: #b35c00;
+}
+
+.trivia ol {
+  width: 60%;
+  margin: 0 auto;
+  padding-left: 20px;
+  line-height: 1.6;
+}
